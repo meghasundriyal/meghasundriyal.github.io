@@ -6,7 +6,7 @@ importance: 2
 img: assets/img/projects/darkweb.jpg
 ---
 
-<div class="col-md-5 float-md-right ml-md-4 mb-3 px-0">
+<div class="col-md-3 float-md-right ml-md-4 mb-3 px-0">
   {% include figure.liquid loading="eager" path="assets/img/projects/darkweb.jpg" title="Topics discussed on Dread" class="img-fluid rounded z-depth-1" zoomable=true %}
   <div class="caption">Map of discussion topics on Dread.</div>
 </div>
