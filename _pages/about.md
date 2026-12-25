@@ -2,7 +2,7 @@
 layout: about
 title: About
 permalink: /
-subtitle: Postdoctoral Researcher  | <a href='https://www.mpi-sp.org/'>MPI-SP, Germany</a>
+subtitle: Postdoctoral Researcher | <a href='https://www.mpi-sp.org/'>MPI-SP, Germany</a> | she/her
 
 profile:
   align: right
@@ -17,11 +17,10 @@ selected_papers: false # includes a list of papers marked as "selected={true}"
 social: true # includes social icons at the bottom of the page
 ---
 
-Hello! My name is Megha (she/her). I am a Postdoctoral Researcher at [Max Planck Institute for Security and Privacy (MPI-SP)](https://www.mpi-sp.org/) in Data Science for Humanity Group, advised by [Meeyoung Cha](https://en.wikipedia.org/wiki/Cha_Meeyoung). My research interest lies at the intersection of Natural Language Processing (NLP) and Computational Social Science (CSS), with a focus on misinformation, online narratives, bias mitigation, and information integrity.
+I am a Postdoctoral Researcher at the [Max Planck Institute for Security and Privacy (MPI-SP)](https://www.mpi-sp.org/) in the Data Science for Humanity group, working with [Meeyoung Cha](https://en.wikipedia.org/wiki/Cha_Meeyoung). I develop NLP and AI methods to understand and safeguard online information ecosystems: how claims and narratives emerge and spread, how hidden online communities operate, and how AI systems themselves can be made trustworthy.
 
-Before joining MPI-SP, I completed my PhD in Computer Science & Engineering at [IIIT-Delhi, India](https://www.iiitd.ac.in/). My doctoral research, supervised by [Dr. Tanmoy Chakraborty](https://tanmoychak.com/) and [Dr. Md Shad Akhtar](https://faculty.iiitd.ac.in/~shad.akhtar/), examined the “Genesis and spread of online claims in the context of misinformation.” I am passionate about developing AI-driven methods that support fact-checking and improve the situation of digital information ecosystems.
+My PhD research at [IIIT-Delhi](https://www.iiitd.ac.in/), advised by [Tanmoy Chakraborty](https://tanmoychak.com/) and [Md Shad Akhtar](https://faculty.iiitd.ac.in/~shad.akhtar/), focused on **[fact-checking](/projects/factchecking/)**. I designed methods to detect, simplify, prioritize, and verify claims on social media, helping fact-checkers keep pace with viral misinformation. During my PhD, I was also a Visiting Researcher at [MBZUAI](https://mbzuai.ac.ae/) with [Preslav Nakov](https://mbzuai.ac.ae/study/faculty/preslav-nakov/).
 
-During my PhD, I had the opportunity to work as a Visiting Researcher at the [Mohamed bin Zayed University of Artificial Intelligence](https://mbzuai.ac.ae/), where I collaborated with [Prof. Preslav Nakov](https://mbzuai.ac.ae/study/faculty/preslav-nakov/) on projects aimed at claim normalization and simplification in social media posts. My earlier academic journey includes a Master’s in Computer Science from the University of Delhi, where I explored fake profile detection on online platforms.
+Building on this foundation, my current research follows two directions. In **[dark web](/projects/darkweb/)** research, I use large-scale measurement to study how anonymous communities organize and how illicit ecosystems such as fraud operate. In **[trustworthy AI](/projects/trustworthy_ai/)**, I study the robustness, reliability, bias, and privacy of AI models. My work has appeared at venues including EMNLP, EACL, IMC, CIKM, eCrime, and IEEE Transactions.
 
-
-Thank you for visiting my website! I am always interested in meaningful collaborations in the areas of factuality and biases in LLMs, computational social sciences, and responsible AI. Feel free to reach out if you’d like to discuss research ideas, or potential collaborations.
+🔎 **I am on the job market for faculty positions starting 2027.** Feel free to reach out!
