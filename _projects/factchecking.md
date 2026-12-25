@@ -12,7 +12,12 @@ Overview of this research direction coming soon.
 
 ## Papers
 
-<!-- Papers are pulled automatically from _bibliography/papers.bib: tag an entry with project={factchecking} to list it here. -->
-<div class="publications">
-{% bibliography --group_by none --query @*[project=factchecking]* %}
-</div>
+<!-- Add papers at the TOP of the list (newest first), same format as the Publications page. -->
+
+1. **The Psychology of Falsehood: A Human-Centric Survey of Misinformation Detection**<br>
+   Arghodeep Nandi, **Megha Sundriyal**, Euna Mehnaz Khan, Jikai Sun, Emily K. Vraga, Jaideep Srivastava, Tanmoy Chakraborty<br>
+   *Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP 2025)*
+
+1. **From Chaos to Clarity: Claim Normalization to Empower Fact-Checking**<br>
+   **Megha Sundriyal**, Tanmoy Chakraborty, Preslav Nakov<br>
+   *Findings of the Association for Computational Linguistics: EMNLP 2023*

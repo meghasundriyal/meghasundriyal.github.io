@@ -12,7 +12,8 @@ Overview of this research direction coming soon.
 
 ## Papers
 
-<!-- Papers are pulled automatically from _bibliography/papers.bib: tag an entry with project={darkweb} to list it here. -->
-<div class="publications">
-{% bibliography --group_by none --query @*[project=darkweb]* %}
-</div>
+<!-- Add papers at the TOP of the list (newest first), same format as the Publications page. -->
+
+1. **Parallel Communities Across the Surface Web and the Dark Web**<br>
+   Wenchao Dong, **Megha Sundriyal**, Seongchan Park, Jaehong Kim, Meeyoung Cha, Tanmoy Chakraborty, Wonjae Lee<br>
+   *Findings of the Association for Computational Linguistics: EMNLP 2025*

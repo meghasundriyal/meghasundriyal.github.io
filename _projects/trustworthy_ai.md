@@ -12,7 +12,6 @@ Overview of this research direction coming soon.
 
 ## Papers
 
-<!-- Papers are pulled automatically from _bibliography/papers.bib: tag an entry with project={trustworthy_ai} to list it here. -->
-<div class="publications">
-{% bibliography --group_by none --query @*[project=trustworthy_ai]* %}
-</div>
+<!-- Add papers at the TOP of the list (newest first), same format as the Publications page. -->
+
+Coming soon.
