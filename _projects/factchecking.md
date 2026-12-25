@@ -3,7 +3,7 @@ layout: page
 title: Fact-Checking
 description: AI methods that detect, simplify, prioritize, and verify social media claims to support fact-checkers.
 importance: 1
-img: assets/img/projects/factchecking.jpg
+# img: assets/img/projects/factchecking.jpg
 ---
 
 Claims on social media go viral within hours, far faster than professional fact-checkers can verify them. Fully automated fact-checking, meanwhile, is not yet reliable enough to replace human judgment. My PhD research tackled this gap by breaking fact-checking into a pipeline of well-defined subtasks, from spotting a claim to verifying it. At each stage, AI can help fact-checkers work faster.
