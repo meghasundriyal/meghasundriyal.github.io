@@ -21,10 +21,6 @@ Claims on social media go viral within hours, far faster than professional fact-
 
 <!-- Add papers at the TOP of the list (newest first), same format as the Publications page. -->
 
-1. **The Psychology of Falsehood: A Human-Centric Survey of Misinformation Detection**<br>
-   Arghodeep Nandi, **Megha Sundriyal**, Euna Mehnaz Khan, Jikai Sun, Emily K. Vraga, Jaideep Srivastava, Tanmoy Chakraborty<br>
-   *Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP 2025)*
-
 1. **Leveraging Rationality Labels for Explainable Claim Check-Worthiness**<br>
    **Megha Sundriyal**, Md Shad Akhtar, Tanmoy Chakraborty<br>
    *IEEE Transactions on Artificial Intelligence, 2025*
@@ -32,3 +28,11 @@ Claims on social media go viral within hours, far faster than professional fact-
 1. **From Chaos to Clarity: Claim Normalization to Empower Fact-Checking**<br>
    **Megha Sundriyal**, Tanmoy Chakraborty, Preslav Nakov<br>
    *Findings of the Association for Computational Linguistics: EMNLP 2023*
+
+1. **Empowering the Fact-Checkers! Automatic Identification of Claim Spans on Twitter**<br>
+   **Megha Sundriyal**, Atharva Kulkarni, Vaibhav Pulastya, Md. Shad Akhtar, Tanmoy Chakraborty<br>
+   *Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP 2022)*
+
+1. **DESYR: Definition and Syntactic Representation Based Claim Detection on the Web**<br>
+   **Megha Sundriyal**, Parantak Singh, Md Shad Akhtar, Shubhashis Sengupta, Tanmoy Chakraborty<br>
+   *Proceedings of the ACM International Conference on Information & Knowledge Management (CIKM 2021)*

@@ -1,7 +1,7 @@
 ---
 layout: page
 permalink: /publications/
-title: Publications
+title: Selected Publications
 description: "For full list of my publications, please visit my <a href='https://scholar.google.com/citations?user=vbmdVSAAAAAJ'>Google Scholar</a> page."
 nav: true
 nav_order: 2
@@ -30,7 +30,7 @@ nav_order: 2
 
 1. **Rethinking Reward Models! A Conceptual Framework for Enhancing LLM Reasoning through Intrinsic Traits**<br>
    Het Riteshkumar Shah, **Megha Sundriyal**<br>
-   *Proceedings of Bridging Planning and Reasoning in Natural Language with Foundational Models (PLAN-FM Bridge) @ AAAI 2026*
+   *Proceedings of Bridging Planning and Reasoning in Natural Language with Foundational Models @ AAAI 2026*
 
 1. **Parallel Communities Across the Surface Web and the Dark Web**<br>
    Wenchao Dong, **Megha Sundriyal**, Seongchan Park, Jaehong Kim, Meeyoung Cha, Tanmoy Chakraborty, Wonjae Lee<br>
