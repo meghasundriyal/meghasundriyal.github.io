@@ -10,7 +10,7 @@ horizontal: false
 
 <!-- pages/projects.md -->
 
-My research lies at the intersection of Natural Language Processing and Computational Social Science. I study how information, and misinformation, is created, spreads, and is exploited online, and I build AI methods that make our information ecosystem more trustworthy. My recent research spans three directions: [**fact-checking**]({{ '/projects/factchecking/' | relative_url }}), [**dark web**]({{ '/projects/darkweb/' | relative_url }}) measurement, and [**trustworthy AI**]({{ '/projects/trustworthy_ai/' | relative_url }}).
+My research lies at the intersection of Natural Language Processing and Computational Social Science. I study how information, and misinformation, is created, spreads, and is exploited online, and I build AI methods that make our information ecosystem more trustworthy. My recent work spans three directions: [**fact-checking**]({{ '/projects/factchecking/' | relative_url }}), [**dark web**]({{ '/projects/darkweb/' | relative_url }}) measurement, and [**trustworthy AI**]({{ '/projects/trustworthy_ai/' | relative_url }}).
 
 <div class="projects">
 {% if site.enable_project_categories and page.display_categories %}

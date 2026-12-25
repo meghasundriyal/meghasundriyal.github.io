@@ -1,9 +1,9 @@
 ---
 layout: page
 title: Dark Web
-description: Measuring communities, narratives, and illicit ecosystems on the dark web.
+description: Understanding communities, narratives, and illicit ecosystems on the dark web social forums.
 importance: 2
-img: assets/img/projects/darkweb.jpg
+# img: assets/img/projects/darkweb.jpg
 ---
 
 <div class="col-md-3 float-md-right ml-md-4 mb-3 px-0">
@@ -15,7 +15,7 @@ The dark web hosts communities that are hard to observe but shape real-world eve
 
 <div class="clearfix"></div>
 
-## Relevant Papers
+### Relevant Papers
 
 <!-- Add papers at the TOP of the list (newest first), same format as the Publications page. -->
 
