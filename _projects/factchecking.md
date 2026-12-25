@@ -18,6 +18,10 @@ Overview of this research direction coming soon.
    Arghodeep Nandi, **Megha Sundriyal**, Euna Mehnaz Khan, Jikai Sun, Emily K. Vraga, Jaideep Srivastava, Tanmoy Chakraborty<br>
    *Proceedings of the Conference on Empirical Methods in Natural Language Processing (EMNLP 2025)*
 
+1. **Leveraging Rationality Labels for Explainable Claim Check-Worthiness**<br>
+   **Megha Sundriyal**, Md Shad Akhtar, Tanmoy Chakraborty<br>
+   *IEEE Transactions on Artificial Intelligence, 2025*
+
 1. **From Chaos to Clarity: Claim Normalization to Empower Fact-Checking**<br>
    **Megha Sundriyal**, Tanmoy Chakraborty, Preslav Nakov<br>
    *Findings of the Association for Computational Linguistics: EMNLP 2023*
