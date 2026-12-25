@@ -1,7 +1,7 @@
 ---
 layout: page
 title: Fact-Checking
-description: AI methods that detect, simplify, prioritize, and verify social media claims to support fact-checkers.
+description: AI methods that detect, simplify, prioritize, and verify online claims to support fact-checkers.
 importance: 1
 # img: assets/img/projects/factchecking.jpg
 ---
@@ -17,7 +17,7 @@ Claims on social media go viral within hours, far faster than professional fact-
   The fact-checking pipeline from my PhD thesis. A social media post passes through claim detection, claim simplification, check-worthiness estimation, and claim verification. Click the figure to enlarge.
 </div>
 
-## Relevant Papers
+### Relevant Papers
 
 <!-- Add papers at the TOP of the list (newest first), same format as the Publications page. -->
 
