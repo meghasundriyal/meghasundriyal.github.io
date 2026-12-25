@@ -359,6 +359,7 @@ filtered_bibtex_keywords:
   [
     abbr,
     abstract,
+    project,
     additional_info,
     altmetric,
     annotation,

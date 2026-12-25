@@ -1,11 +1,10 @@
 ---
 layout: page
-title: projects
+title: Projects
 permalink: /projects/
-description: A growing collection of your cool projects.
-nav: false
-nav_order: 
-display_categories: [work, fun]
+description: My research spans three directions. Click a card to see an overview and related papers.
+nav: true
+nav_order: 4
 horizontal: false
 ---
 
