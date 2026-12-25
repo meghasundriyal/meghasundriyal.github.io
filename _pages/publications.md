@@ -1,7 +1,8 @@
 ---
 layout: page
 permalink: /publications/
-title: Selected Publications
+title: Publications
+heading: Selected Publications
 description: "For full list of my publications, please visit my <a href='https://scholar.google.com/citations?user=vbmdVSAAAAAJ'>Google Scholar</a> page."
 nav: true
 nav_order: 2
