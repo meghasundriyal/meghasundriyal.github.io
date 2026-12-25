@@ -6,9 +6,7 @@ importance: 2
 # img: assets/img/projects/darkweb.png   # TODO: add a card image (e.g., a key figure from one of the papers)
 ---
 
-<!-- TODO: 1–3 paragraph overview: the problem, your approach, and key findings. -->
-
-Overview of this research direction coming soon.
+The dark web hosts communities that are hard to observe but shape real-world events. Because these spaces are hidden, anonymous, and short-lived, little is known about how they are organized, what people discuss there, and how they relate to the mainstream web. A current focus of my research is *Dread*, a major dark web social forum. I study it from several angles: what its users talk about, how they organize themselves without any central oversight, and how illicit activities such as fraud operate there. I also compare dark web communities with their counterparts on the surface web to understand how discussions change under anonymity.
 
 ## Relevant Papers
 
