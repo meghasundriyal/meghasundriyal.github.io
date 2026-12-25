@@ -1,16 +1,23 @@
 ---
 layout: page
 title: Fact-Checking
-description: AI methods that detect, normalize, and verify claims to support fact-checkers.
+description: AI methods that detect, simplify, prioritize, and verify social media claims to support fact-checkers.
 importance: 1
-# img: assets/img/projects/factchecking.png   # TODO: add a card image (e.g., a key figure from one of the papers)
+img: assets/img/projects/factchecking.jpg
 ---
 
-<!-- TODO: 1–3 paragraph overview: the problem, your approach, and key findings. -->
+Claims on social media go viral within hours, far faster than professional fact-checkers can verify them. Fully automated fact-checking, meanwhile, is not yet reliable enough to replace human judgment. My PhD research tackled this gap by breaking fact-checking into a pipeline of well-defined subtasks, from spotting a claim to verifying it. At each stage, AI can help fact-checkers work faster.
 
-Overview of this research direction coming soon.
+<div class="row mt-3">
+  <div class="col-sm mt-3 mt-md-0">
+    {% include figure.liquid loading="eager" path="assets/img/projects/factchecking.jpg" title="Fact-checking pipeline" class="img-fluid rounded z-depth-1" zoomable=true %}
+  </div>
+</div>
+<div class="caption">
+  The fact-checking pipeline from my PhD thesis. A social media post passes through claim detection, claim simplification, check-worthiness estimation, and claim verification. Click the figure to enlarge.
+</div>
 
-## Papers
+## Relevant Papers
 
 <!-- Add papers at the TOP of the list (newest first), same format as the Publications page. -->
 

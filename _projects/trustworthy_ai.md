@@ -10,7 +10,7 @@ importance: 3
 
 Overview of this research direction coming soon.
 
-## Papers
+## Relevant Papers
 
 <!-- Add papers at the TOP of the list (newest first), same format as the Publications page. -->
 
