@@ -24,7 +24,8 @@ nav_order: 6
 
 <table class="table table-sm table-borderless">
   <tr><th style="width: 20%">Jan 2027</th><td>Guest lecture on <em>Information Integrity in the Age of AI</em> at Ruhr University Bochum (upcoming).</td></tr>
-  <tr><th>2024, 2025</th><td>Teaching Assistant for <a href="https://onlinecourses.nptel.ac.in/noc24_cs90/preview">Social Network Analysis</a>, NPTEL online course.</td></tr>
+  <tr><th>Monsoon 2025</th><td>Teaching Assistant for <a href="https://onlinecourses.nptel.ac.in/e-learning/preview/noc25_cs100">Social Network Analysis</a> (CS100), NPTEL online course.</td></tr>
+  <tr><th>Monsoon 2024</th><td>Teaching Assistant for <a href="https://onlinecourses.nptel.ac.in/noc24_cs90/preview">Social Network Analysis</a> (CS90), NPTEL online course.</td></tr>
   <tr><th>Mar 2024</th><td>Guest lecture on <em>Detecting Fake News and Misinformation in Social Media</em> at IIIT-Delhi.</td></tr>
   <tr><th>Monsoon 2022</th><td>Teaching Assistant for <a href="http://techtree.iiitd.edu.in/viewDescription/filename?=CSE556">Natural Language Processing</a> (CSE556), IIIT-Delhi.</td></tr>
   <tr><th>Winter 2022</th><td>Teaching Assistant for <a href="https://techtree.iiitd.edu.in/viewDescription/filename?=CSE641">Deep Learning</a> (CSE641), IIIT-Delhi.</td></tr>
