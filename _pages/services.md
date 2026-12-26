@@ -1,7 +1,8 @@
 ---
 layout: page
-permalink: /services/
-title: Talks & Services
+permalink: /service/
+title: Service
+heading: Community Service
 description:
 nav: true
 nav_order: 6
@@ -9,7 +10,7 @@ nav_order: 6
 
 <!-- Add new rows at the TOP of each table (newest first). Each row: <tr><th>date</th><td>one sentence</td></tr> -->
 
-### Talks
+### Invited Talks
 
 <table class="table table-sm table-borderless">
   <tr><th style="width: 20%">Jun 2026</th><td>Talk on <em>Hidden Networks, Visible Consequences: Investigating Dynamics of Dark Web Communities</em> at the Interdisciplinary Corruption Research Network (ICRN), Duisburg.</td></tr>
